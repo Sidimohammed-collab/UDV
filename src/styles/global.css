@@ -1,0 +1,152 @@
+/* ============================================================
+   global.css – Base reset, typography, dark theme & print rules
+   ============================================================ */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+@import './variables.css';
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-family);
+  background-color: var(--color-bg);
+  color: var(--color-ink);
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+.table-scroll-wrap {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* ── Weighty, smooth wiggle-float animation ── */
+@keyframes sticker-wiggle {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) rotate(-2deg);
+  }
+  25% {
+    transform: translate3d(2px, -4px, 0) rotate(1.2deg);
+  }
+  50% {
+    transform: translate3d(0, -7px, 0) rotate(2.2deg);
+  }
+  75% {
+    transform: translate3d(-2px, -3px, 0) rotate(-1deg);
+  }
+}
+
+.sticker-sun,
+.sticker-moon,
+.sticker-question {
+  animation: sticker-wiggle 5.5s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite;
+  will-change: transform;
+}
+
+.sticker-moon {
+  animation-delay: -1.8s;
+}
+
+.sticker-question {
+  animation-delay: -3.4s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sticker-sun,
+  .sticker-moon,
+  .sticker-question {
+    animation: none;
+  }
+}
+
+/* ── Print styles (TP5 Section 6.7) ─────────────────────────── */
+@media print {
+  .no-print,
+  .app-sidebar,
+  .app-topbar,
+  .navbar-outer,
+  .toast-stack,
+  .random-banner-wrap,
+  .cal-slot-actions,
+  .cal-add-slot,
+  .btn-go-plan,
+  .calendar-header-right,
+  .cal-view-switch,
+  .mobile-day-picker,
+  button {
+    display: none !important;
+  }
+
+  body,
+  .app-shell,
+  .app-main,
+  .calendar-page,
+  .shared-menu-page {
+    background: #FFFFFF !important;
+    color: #1F2420 !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    display: block !important;
+  }
+
+  .calendar-grid {
+    display: grid !important;
+    grid-template-columns: repeat(7, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+  }
+
+  .cal-day-card,
+  .shared-day-card {
+    box-shadow: none !important;
+    border: 1px solid #D5CFC5 !important;
+    break-inside: avoid;
+    background: #FFFFFF !important;
+  }
+
+  .print-only-header {
+    display: block !important;
+    margin-bottom: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #FF6B3D;
+  }
+}
+
+.print-only-header {
+  display: none;
+}

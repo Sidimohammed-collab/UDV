@@ -1,0 +1,86 @@
+/* ============================================================
+   RandomMenuBanner.css — SCRUM-31 Menu aléatoire
+   ============================================================ */
+@import './variables.css';
+
+.random-banner-wrap {
+  margin-top: 22px;
+}
+
+.random-banner-card {
+  background: var(--color-white);
+  border-radius: 30px;
+  padding: 18px 22px;
+  box-shadow: var(--shadow-card-sm);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.random-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex: 1;
+  min-width: 240px;
+}
+
+.random-banner-sticker {
+  width: 58px;
+  height: 58px;
+  object-fit: contain;
+  filter: var(--shadow-sticker);
+  flex-shrink: 0;
+}
+
+.random-banner-title {
+  font-size: 17px;
+  font-weight: var(--fw-bold);
+  color: var(--color-ink);
+}
+
+.random-banner-sub {
+  margin-top: 4px;
+  font-size: 13.5px;
+  color: var(--color-ink-muted);
+}
+
+.btn-random-generate {
+  height: 48px;
+  padding: 0 24px;
+  border-radius: 24px;
+  border: none;
+  background: var(--gradient-ai-sparkle);
+  color: var(--color-white);
+  font-size: 14.5px;
+  font-weight: var(--fw-semibold);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  box-shadow: 0 10px 22px rgba(255, 107, 61, 0.25);
+  transition: transform var(--transition-fast), opacity var(--transition-fast);
+}
+
+.btn-random-generate:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+.btn-random-generate:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.random-banner-feedback {
+  margin-top: 10px;
+  padding: 9px 18px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--color-ink);
+  font-size: 13.5px;
+  font-weight: var(--fw-semibold);
+  width: fit-content;
+}
