@@ -71,7 +71,7 @@
   border-radius: 27px;
   border: none;
   background: var(--color-primary);
-  color: var(--color-white);
+  color: var(--color-on-accent);
   font-size: 15.5px;
   font-weight: var(--fw-semibold);
   display: inline-flex;
@@ -233,7 +233,7 @@
 .meal-catalog-name {
   font-size: 19px;
   font-weight: var(--fw-bold);
-  color: var(--color-white);
+  color: var(--color-on-accent);
   line-height: 1.18;
 }
 
@@ -308,7 +308,7 @@
   margin-top: 48px;
   padding: 40px;
   text-align: center;
-  background: rgba(255, 255, 255, 0.65);
+  background: var(--color-surface-soft);
   border-radius: 28px;
   color: var(--color-ink-muted);
 }
@@ -403,8 +403,8 @@
   font-weight: var(--fw-bold);
   padding: 3px 8px;
   border-radius: var(--radius-full);
-  background: rgba(255, 255, 255, 0.72);
-  color: #1F2420;
+  background: var(--color-surface-soft);
+  color: var(--color-ink);
 }
 
 .meal-mini-badge--warn {

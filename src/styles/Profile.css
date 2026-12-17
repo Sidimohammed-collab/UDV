@@ -29,7 +29,7 @@
   background: var(--gradient-orange-card);
   box-shadow: var(--shadow-hero-card);
   padding: 40px 28px 34px;
-  color: var(--color-white);
+  color: var(--color-on-accent);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -171,8 +171,8 @@
 }
 
 .profile-alert--success {
-  background: rgba(143, 191, 122, 0.22);
-  color: #2D5A1E;
+  background: var(--toast-success-bg);
+  color: var(--toast-success-ink);
 }
 
 .profile-form {
@@ -220,7 +220,7 @@
 }
 
 .profile-input-wrap input:disabled {
-  background: rgba(255, 255, 255, 0.55);
+  background: var(--color-slot-empty-bg);
   color: var(--color-ink-muted);
 }
 

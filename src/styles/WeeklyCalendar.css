@@ -47,7 +47,8 @@
 .calendar-header-right {
   display: flex;
   align-items: center;
-  gap: 14px;
+  gap: 10px;
+  flex-wrap: wrap;
 }
 
 .calendar-sticker {
@@ -88,9 +89,9 @@
 }
 
 .cal-day-card {
-  background: rgba(255, 255, 255, 0.85);
+  background: var(--color-card-soft);
   backdrop-filter: blur(10px);
-  border: 1px solid rgba(255, 255, 255, 0.9);
+  border: 1px solid var(--color-card-soft-border);
   border-radius: 30px;
   padding: 20px;
   box-shadow: var(--shadow-card-sm);
@@ -130,7 +131,7 @@
   padding: 4px 12px;
   border-radius: 999px;
   background: var(--color-primary);
-  color: var(--color-white);
+  color: var(--color-on-accent);
   font-size: 12px;
   font-weight: var(--fw-semibold);
 }
@@ -149,8 +150,8 @@
 }
 
 .cal-slot.empty {
-  border: 1.5px dashed rgba(31, 36, 32, 0.16);
-  background: rgba(255, 255, 255, 0.45);
+  border: 1.5px dashed var(--color-dashed-border);
+  background: var(--color-slot-empty-bg);
 }
 
 .cal-slot-label {
@@ -230,7 +231,7 @@
 
 .cal-icon-btn.danger:hover {
   background: var(--color-danger);
-  color: var(--color-white);
+  color: var(--color-on-accent);
 }
 
 .cal-slot-add {

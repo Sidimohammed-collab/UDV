@@ -133,7 +133,7 @@
   margin-top: 10px;
   font-size: 34px;
   font-weight: var(--fw-bold);
-  color: var(--color-white);
+  color: var(--color-on-accent);
   line-height: 1.12;
   letter-spacing: -0.02em;
 }
@@ -201,7 +201,7 @@
 }
 
 .meal-slot-time--dark {
-  color: rgba(31, 36, 32, 0.75);
+  color: var(--color-ink-muted);
 }
 
 .meal-slot-title--dark {
@@ -213,7 +213,7 @@
   margin-top: 14px;
   font-size: 14.5px;
   line-height: 1.45;
-  color: rgba(31, 36, 32, 0.75);
+  color: var(--color-ink-muted);
 }
 
 .dinner-actions {
@@ -320,7 +320,7 @@
 
 .shortcut-icon--orange {
   background: var(--color-primary);
-  color: var(--color-white);
+  color: var(--color-on-accent);
 }
 
 .shortcut-icon--beige {

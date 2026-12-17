@@ -51,15 +51,6 @@ const EditMeal = () => {
     reader.readAsDataURL(file);
   };
 
-  const handleAiFill = () => {
-    setDescription(
-      `${name.trim() || 'Ce plat'} préparé maison avec des ingrédients frais et de saison.`
-    );
-    if (ingredients.length === 0) {
-      setIngredients(['Huile d’olive', 'Oignons', 'Épices douces', 'Herbes fraîches']);
-    }
-  };
-
   const handleSubmit = (e) => {
     e.preventDefault();
     if (!name.trim()) {
@@ -161,7 +152,6 @@ const EditMeal = () => {
             onDescriptionChange={setDescription}
             ingredients={ingredients}
             onIngredientsChange={setIngredients}
-            onAiFill={handleAiFill}
             onSubmit={handleSubmit}
             submitLabel="Enregistrer les modifications"
             error={error}

@@ -26,7 +26,6 @@ import makroudImg from '../assets/images/makroud.png';
 import chorbaImg from '../assets/images/chorba.png';
 import mechouiaImg from '../assets/images/mechouia.png';
 import stickerChef from '../assets/images/sticker-chef.png';
-import stickerRobot from '../assets/images/sticker-robot.png';
 import '../styles/Login.css';
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -174,15 +173,9 @@ const Login = () => {
               </span>
               <div className="ai-pill-text">
                 <span className="ai-pill-title">Ce soir : Chorba frik ?</span>
-                <span className="ai-pill-sub">Suggestion de l&apos;IA</span>
+                <span className="ai-pill-sub">Suggestion du jour</span>
               </div>
             </div>
-            <img
-              src={stickerRobot}
-              alt=""
-              className="login-robot-sticker"
-              aria-hidden="true"
-            />
           </div>
 
           <div className="food-plate food-plate--makroud" aria-hidden="true">

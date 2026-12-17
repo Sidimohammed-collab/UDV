@@ -24,6 +24,11 @@ import '../styles/Navbar.css';
 const ROUTE_BREADCRUMBS = {
   '/home': [{ label: 'Accueil', path: '/home' }, { label: 'Tableau de bord' }],
   '/calendar': [{ label: 'Accueil', path: '/home' }, { label: 'Menu de la semaine' }],
+  '/plan': [
+    { label: 'Accueil', path: '/home' },
+    { label: 'Menu de la semaine', path: '/calendar' },
+    { label: 'Planifier un repas' },
+  ],
   '/random': [
     { label: 'Accueil', path: '/home' },
     { label: 'Menu de la semaine', path: '/calendar' },

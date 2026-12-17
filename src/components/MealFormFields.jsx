@@ -5,8 +5,7 @@
  * used by CreateMeal (SCRUM-8) and EditMeal (SCRUM-9).
  */
 import { useState } from 'react';
-import { SparkleIcon, CheckIcon, PlusIcon, XIcon } from '../assets/icons';
-import stickerRobot from '../assets/images/sticker-robot.png';
+import { CheckIcon, PlusIcon, XIcon } from '../assets/icons';
 
 const CATEGORIES = ['Entrée', 'Plat', 'Dessert'];
 
@@ -19,7 +18,6 @@ const MealFormFields = ({
   onDescriptionChange,
   ingredients,
   onIngredientsChange,
-  onAiFill,
   onSubmit,
   submitLabel,
   error,
@@ -42,33 +40,20 @@ const MealFormFields = ({
 
   return (
     <form className="meal-form-fields" onSubmit={onSubmit}>
-      {/* Name + AI Helper Button */}
+      {/* Meal Name */}
       <div className="meal-field-group">
         <label className="meal-field-label" htmlFor="meal-name">
           Nom du repas
         </label>
-        <div className="name-ai-row">
-          <div className="name-input-wrap">
-            <input
-              id="meal-name"
-              type="text"
-              className={`meal-input${error ? ' error' : ''}`}
-              placeholder="Ex : Chakhchoukha"
-              value={name}
-              onChange={(e) => onNameChange(e.target.value)}
-            />
-            <img
-              src={stickerRobot}
-              alt=""
-              className="form-robot-sticker"
-              aria-hidden="true"
-            />
-          </div>
-
-          <button type="button" className="btn-ai-assist" onClick={onAiFill}>
-            <SparkleIcon size={15} />
-            <span>Aide de l&apos;IA</span>
-          </button>
+        <div className="name-input-wrap">
+          <input
+            id="meal-name"
+            type="text"
+            className={`meal-input${error ? ' error' : ''}`}
+            placeholder="Ex : Chakhchoukha"
+            value={name}
+            onChange={(e) => onNameChange(e.target.value)}
+          />
         </div>
         {error && <span className="meal-field-error">{error}</span>}
       </div>

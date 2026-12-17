@@ -32,7 +32,7 @@
   gap: 6px;
   padding: 5px 14px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.72);
+  background: var(--color-surface-soft);
   color: var(--color-primary);
   font-size: 12.5px;
   font-weight: var(--fw-bold);
@@ -110,7 +110,7 @@
 
 .admin-kpi-card--orange {
   background: var(--gradient-orange-card-diag);
-  color: var(--color-white);
+  color: var(--color-on-accent);
 }
 
 .admin-kpi-card--orange span {
@@ -118,14 +118,14 @@
 }
 
 .admin-kpi-card--orange strong {
-  color: var(--color-white);
+  color: var(--color-on-accent);
 }
 
 .admin-notice {
   margin-top: 16px;
   padding: 10px 18px;
   border-radius: 999px;
-  background: rgba(255, 255, 255, 0.88);
+  background: var(--color-card-soft);
   color: var(--color-ink);
   font-size: 13.5px;
   font-weight: var(--fw-semibold);
@@ -183,7 +183,7 @@
 
 .admin-btn-primary {
   background: var(--color-primary);
-  color: var(--color-white);
+  color: var(--color-on-accent);
 }
 
 .admin-btn-secondary {
@@ -209,12 +209,12 @@
   text-transform: uppercase;
   letter-spacing: 0.04em;
   color: var(--color-ink-muted);
-  border-bottom: 1px solid #EFEAE0;
+  border-bottom: 1px solid var(--color-table-border);
 }
 
 .admin-table td {
   padding: 14px;
-  border-bottom: 1px solid #F5F1EA;
+  border-bottom: 1px solid var(--color-table-border);
   color: var(--color-ink);
 }
 
@@ -238,8 +238,8 @@
 }
 
 .status-on {
-  background: rgba(143, 191, 122, 0.28);
-  color: #2D5A1E;
+  background: var(--toast-success-bg);
+  color: var(--toast-success-ink);
 }
 
 .status-off {
@@ -262,7 +262,7 @@
 
 .admin-icon-btn.danger:hover {
   background: var(--color-danger);
-  color: var(--color-white);
+  color: var(--color-on-accent);
 }
 
 /* ── Meals & Plan Lists ───────────────────────────────────── */

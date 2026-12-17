@@ -10,7 +10,6 @@ import { useMeals, WEEK_DAYS, EXTRA_AI_DISHES } from '../context/MealsContext';
 import { useToast } from '../context/ToastContext';
 import { RefreshIcon, CheckIcon, TrashIcon } from '../assets/icons';
 import stickerCalendar from '../assets/images/sticker-calendar.png';
-import stickerRobot from '../assets/images/sticker-robot.png';
 import stickerCheck from '../assets/images/sticker-check.png';
 import '../styles/PlanMeal.css';
 
@@ -229,16 +228,10 @@ const PlanMeal = () => {
                 )}
               </div>
 
-              {/* AI Proposals */}
+              {/* Suggestions */}
               <div className="plan-ai-section">
                 <div className="plan-ai-header">
-                  <h3>L&apos;IA propose aussi</h3>
-                  <img
-                    src={stickerRobot}
-                    alt=""
-                    className="plan-robot-sticker"
-                    aria-hidden="true"
-                  />
+                  <h3>Suggestions de repas</h3>
                 </div>
 
                 <div className="plan-ai-grid">

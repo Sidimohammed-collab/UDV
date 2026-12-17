@@ -277,7 +277,7 @@ const Home = () => {
           </section>
 
           <section className="ideas-section">
-            <h2 className="home-right-title">Idées de l&apos;IA pour ce soir</h2>
+            <h2 className="home-right-title">Suggestions pour ce soir</h2>
 
             <div className="ideas-list">
               {aiDinnerIdeas.map((idea) => (

@@ -49,7 +49,7 @@
   position: relative;
   border-radius: 36px;
   padding: 32px 34px 36px;
-  color: var(--color-white);
+  color: var(--color-on-accent);
   min-height: 360px;
 }
 
@@ -59,7 +59,7 @@
 }
 
 .role-card--sm {
-  background: var(--color-ink);
+  background: var(--color-dark-card);
   box-shadow: var(--shadow-meal-card);
 }
 
@@ -154,7 +154,7 @@
   height: 22px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.22);
-  color: var(--color-white);
+  color: var(--color-on-accent);
   display: inline-flex;
   align-items: center;
   justify-content: center;

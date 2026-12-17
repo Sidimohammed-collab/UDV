@@ -15,21 +15,6 @@ import stickerCamera from '../assets/images/sticker-camera.png';
 import stickerPlus from '../assets/images/sticker-plus.png';
 import '../styles/MealForm.css';
 
-const AI_PRESETS = {
-  chakhchoukha: {
-    category: 'Plat',
-    description:
-      'Galette rougag émiettée dans une sauce rouge aux pois chiches et légumes.',
-    ingredients: ['Rougag', 'Poulet', 'Pois chiches', 'Tomates'],
-  },
-  default: {
-    category: 'Plat',
-    description:
-      'Recette maison savoureuse et équilibrée, idéale pour un repas en famille.',
-    ingredients: ['Huile d’olive', 'Oignons', 'Épices douces', 'Herbes fraîches'],
-  },
-};
-
 const CreateMeal = () => {
   const navigate = useNavigate();
   const fileInputRef = useRef(null);
@@ -52,18 +37,6 @@ const CreateMeal = () => {
     const reader = new FileReader();
     reader.onload = () => setPhoto(reader.result);
     reader.readAsDataURL(file);
-  };
-
-  const handleAiFill = () => {
-    const key = name.trim().toLowerCase();
-    const preset = AI_PRESETS[key] || AI_PRESETS.default;
-    setCategory(preset.category);
-    setDescription(
-      key && !AI_PRESETS[key]
-        ? `${name.trim()} préparé maison avec des ingrédients frais et de saison.`
-        : preset.description
-    );
-    setIngredients(preset.ingredients);
   };
 
   const handleSubmit = (e) => {
@@ -158,7 +131,7 @@ const CreateMeal = () => {
               Ajouter un <span>repas</span>
             </h1>
             <p className="meal-form-sub">
-              Écrivez le nom, l&apos;IA peut remplir le reste.
+              Renseignez les détails du plat pour l&apos;ajouter au catalogue.
             </p>
             <img
               src={stickerPlus}
@@ -180,7 +153,6 @@ const CreateMeal = () => {
             onDescriptionChange={setDescription}
             ingredients={ingredients}
             onIngredientsChange={setIngredients}
-            onAiFill={handleAiFill}
             onSubmit={handleSubmit}
             submitLabel="Enregistrer le repas"
             error={error}

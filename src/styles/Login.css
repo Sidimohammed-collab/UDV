@@ -72,7 +72,7 @@
 .login-logo-name {
   font-size: 24px;
   font-weight: var(--fw-bold);
-  color: var(--color-white);
+  color: var(--color-on-accent);
   letter-spacing: -0.02em;
 }
 
@@ -87,7 +87,7 @@
 .login-hero-heading {
   font-size: 46px;
   font-weight: var(--fw-bold);
-  color: var(--color-white);
+  color: var(--color-on-accent);
   line-height: 1.14;
   letter-spacing: -0.025em;
   margin-bottom: 18px;
@@ -125,7 +125,7 @@
   height: 40px;
   border-radius: 50%;
   background: var(--gradient-ai-sparkle);
-  color: var(--color-white);
+  color: var(--color-on-accent);
   display: flex;
   align-items: center;
   justify-content: center;

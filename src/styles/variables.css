@@ -61,8 +61,14 @@
 
   /* ── Surface & Card Colors ───────────────────────────────── */
   --color-white: #FFFFFF;
+  --color-on-accent: #FFFFFF;
+  --color-dark-card: #1F2420;
   --color-surface-solid: #FFFFFF;
   --color-surface-soft: rgba(255, 255, 255, 0.72);
+  --color-card-soft: rgba(255, 255, 255, 0.85);
+  --color-card-soft-border: rgba(255, 255, 255, 0.9);
+  --color-slot-empty-bg: rgba(255, 255, 255, 0.45);
+  --color-dashed-border: rgba(31, 36, 32, 0.22);
   --color-sidebar-bg: rgba(255, 255, 255, 0.42);
   --color-sidebar-active: #1F2420;
   --color-sidebar-active-ink: #FFFFFF;
@@ -150,8 +156,14 @@
   --color-primary-dark: #D45020;
 
   --color-white: #1E231F;
+  --color-on-accent: #FFFFFF;
+  --color-dark-card: #252B26;
   --color-surface-solid: #1E231F;
   --color-surface-soft: rgba(30, 35, 31, 0.78);
+  --color-card-soft: rgba(30, 35, 31, 0.82);
+  --color-card-soft-border: rgba(255, 255, 255, 0.10);
+  --color-slot-empty-bg: rgba(41, 46, 42, 0.55);
+  --color-dashed-border: rgba(255, 255, 255, 0.18);
   --color-sidebar-bg: rgba(28, 33, 29, 0.72);
   --color-sidebar-active: #E8602F;
   --color-sidebar-active-ink: #FFFFFF;
